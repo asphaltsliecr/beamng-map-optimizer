@@ -14,6 +14,7 @@ Made by **khmah** and **Claude**. It was built to make huge MapNG maps run smoot
 - **Collision setting:** drive through bushes and rocks, or trees too
 - **Remove stacked duplicates** and **Limit view distance** tweaks
 - **Map list** button that shows the maps in your mods folder
+- **Post-Optimization Message:** new animation after finishing making optimized map, with better ui
 - Drag and drop a map anywhere on the window
 - Extra tweaks sorted into groups
 - Centered About panel with two columns and a scroll bar
