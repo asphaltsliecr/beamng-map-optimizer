@@ -4,7 +4,7 @@
 
 Make heavy BeamNG.drive and BeamMP maps lighter by removing vegetation and shrinking large textures.
 
-Made by **khmah**. Powered by Claude: the app was built with its help, and doesn't use AI while running.
+Made by **khmah** and **Claude**: this was made for making huge MapNG maps smoother/run, but works for any map.
 
 ## Features
 
