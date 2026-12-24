@@ -1,10 +1,21 @@
 # BeamNG Map Optimizer
 
-<img width="700" alt="BeamNG Map Optimizer window" src="https://github.com/user-attachments/assets/77429ca9-67aa-4e1d-bd72-7565e91552a6" />
+> **🎉 New update: v1.1 just dropped!** [Download it here](https://github.com/asphaltsliecr/beamng-map-optimizer/releases/latest)
 
-Make heavy BeamNG.drive and BeamMP maps lighter by removing vegetation and shrinking large textures.
+<img width="1016" height="742" alt="image" src="https://github.com/user-attachments/assets/62123123-d177-442a-b119-1d92a46cf158" />
 
-Made by **khmah** and **Claude**: this was made for making huge MapNG maps smoother/run, but works for any map.
+Make heavy BeamNG.drive maps lighter by removing vegetation, shrinking large textures and cutting down extra detail.
+
+Made by **khmah** and **Claude**. It was built to make huge MapNG maps run smoother, but it works on other maps too.
+
+## What's new in v1.1
+
+- **Extra tweaks** for props, roads, lighting, water and effects, with a **Toggle all extras** button
+- New loading screen that waits until everything is ready
+- New About panel (the **i** button) with what's new and how it works
+- Buttons and switches push down when clicked
+- New full-height scroll bar for the optimization options
+- The map report now lists road decals and the biggest 3D models
 
 ## Features
 
@@ -12,15 +23,28 @@ Made by **khmah** and **Claude**: this was made for making huge MapNG maps smoot
 - **Ground grass:** thinned along with bushes, or removed completely
 - **Texture limits:** 4096, 2048, 1024 or a custom size
 - **Vegetation list:** search it and fix anything that was detected wrong
-- **Map report:** object counts, large textures and likely problems
+- **Map report:** object counts, large textures, big models and likely problems
 - **Safety check:** the new zip is checked before your original is moved
 - **Backups:** restore your original map from inside the app
 - Removes leftover files such as `.psd` and `.blend` from the new zip
 
+### Extra tweaks
+
+These are all off until you turn them on.
+
+| Tweak | What it does |
+| --- | --- |
+| Remove small clutter props | Removes things like trash, crates, barrels and benches |
+| Remove road cracks and stains | Removes road wear decals such as cracks and skid marks |
+| Simplify road curves | Uses less detail on road curves |
+| Turn off lamp shadows | Lamps still light up but don't cast shadows |
+| Simpler water reflections | Turns off full reflections on water |
+| Remove smoke and dust effects | Removes unnamed particle effects |
+
 ## Download
 
-1. Go to the **Releases** page of this repository.
-2. Download `BeamNG Optimizer.exe`.
+1. Go to the [latest release](https://github.com/asphaltsliecr/beamng-map-optimizer/releases/latest).
+2. Download and unzip `BeamNG.Optimizer.exe`.
 3. Run it. You don't need Python.
 
 The app isn't code-signed, so Windows may warn you about an unknown publisher. If you trust this download, choose **More info**, then **Run anyway**.
@@ -33,7 +57,7 @@ The app isn't code-signed, so Windows may warn you about an unknown publisher. I
 
    <img width="600" alt="Choosing a map" src="https://github.com/user-attachments/assets/5d8fe5d6-c048-463b-ab99-2e490a055011" />
 
-3. Choose a vegetation level and texture size.
+3. Choose a vegetation level, texture size and any extra tweaks.
 
    <img width="260" alt="Optimization options" src="https://github.com/user-attachments/assets/3a62e4a7-c941-426d-a072-e8b8090c0424" />
 
@@ -55,7 +79,7 @@ The map keeps its original name in the game's map list.
 - Results depend on the map. Removing vegetation won't fix every performance problem.
 - Old-format forest files can't be thinned.
 - Very small custom texture sizes may break a map.
-- The app looks for mods in `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods`. If you moved your user folder, turn off **Install to my mods folder** and copy the new zip over yourself.
+- The app looks for mods in `%LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods`. If you moved your user folder, turn off **Install to my mods folder** and copy the new zip over yourself. This switch turns back on each time you open the app.
 - Ask the map's author before sharing an optimized copy of their map.
 
 ## Run or build from source
