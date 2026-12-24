@@ -2,7 +2,7 @@
 
 > **🎉 New update: v1.2 just dropped!** [Download it here](https://github.com/asphaltsliecr/beamng-map-optimizer/releases/latest)
 
-<img width="1128" height="892" alt="image" src="https://github.com/user-attachments/assets/8073c0db-9116-4ab4-b081-1331a7a7ceae" />
+<img width="700" alt="BeamNG Map Optimizer main window" src="https://github.com/user-attachments/assets/8073c0db-9116-4ab4-b081-1331a7a7ceae" />
 
 Make heavy BeamNG.drive maps lighter by removing vegetation, shrinking large textures and cutting down extra detail.
 
