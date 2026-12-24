@@ -1,5 +1,6 @@
 # BeamNG Map Optimizer
-<img width="1093" height="785" alt="image" src="https://github.com/user-attachments/assets/77429ca9-67aa-4e1d-bd72-7565e91552a6" />
+
+<img width="700" alt="BeamNG Map Optimizer window" src="https://github.com/user-attachments/assets/77429ca9-67aa-4e1d-bd72-7565e91552a6" />
 
 Make heavy BeamNG.drive and BeamMP maps lighter by removing vegetation and shrinking large textures.
 
@@ -19,22 +20,31 @@ Made by **khmah**. Powered by Claude: the app was built with its help, and doesn
 ## Download
 
 1. Go to the **Releases** page of this repository.
-2. Download the zip and unzip it.
-3. Run `BeamNG Map Optimizer.exe`. You don't need Python.
+2. Download `BeamNG Optimizer.exe`.
+3. Run it. You don't need Python.
 
 The app isn't code-signed, so Windows may warn you about an unknown publisher. If you trust this download, choose **More info**, then **Run anyway**.
 
 ## How to use
 
 1. Close BeamNG.
+
 2. Pick your map zip.
-  <img width="1059" height="68" alt="image" src="https://github.com/user-attachments/assets/5d8fe5d6-c048-463b-ab99-2e490a055011" />
-4. Choose a vegetation level and texture size.
-   <img width="368" height="528" alt="image" src="https://github.com/user-attachments/assets/3a62e4a7-c941-426d-a072-e8b8090c0424" />
-6. Click **Make optimized map**.
-  <img width="289" height="50" alt="image" src="https://github.com/user-attachments/assets/297d3f82-684e-4ad5-b0a0-4f23fcb282ae" />
-8. Clear the cache in the BeamNG launcher, then load the map.
-<img width="937" height="470" alt="image" src="https://github.com/user-attachments/assets/13cdd8cd-26ff-4e44-b040-180e7be44194" />
+
+   <img width="600" alt="Choosing a map" src="https://github.com/user-attachments/assets/5d8fe5d6-c048-463b-ab99-2e490a055011" />
+
+3. Choose a vegetation level and texture size.
+
+   <img width="260" alt="Optimization options" src="https://github.com/user-attachments/assets/3a62e4a7-c941-426d-a072-e8b8090c0424" />
+
+4. Click **Make optimized map**.
+
+   <img width="200" alt="Make optimized map button" src="https://github.com/user-attachments/assets/297d3f82-684e-4ad5-b0a0-4f23fcb282ae" />
+
+5. Clear the cache in the BeamNG launcher, then load the map.
+
+   <img width="500" alt="Clearing the cache and loading the map" src="https://github.com/user-attachments/assets/13cdd8cd-26ff-4e44-b040-180e7be44194" />
+
 The map keeps its original name in the game's map list.
 
 **BeamMP servers:** put the new zip in `Resources/Client` and remove the old one.
@@ -55,7 +65,7 @@ You need Windows and Python 3.
 ```
 py -m pip install pillow pyinstaller
 py beamng_map_optimizer.pyw
-py -m PyInstaller --onefile --windowed --name "BeamNG Map Optimizer" beamng_map_optimizer.pyw
+py -m PyInstaller --onefile --windowed --name "BeamNG Optimizer" beamng_map_optimizer.pyw
 ```
 
 ## Found a bug?
